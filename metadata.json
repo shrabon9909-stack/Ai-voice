@@ -1,0 +1,6 @@
+{
+  "name": "Noor Katha — Reverent Faith Storytelling",
+  "description": "A serene Bengali-Islamic bedtime storytelling and reverent female narration studio guided by warm, unhurried oral tradition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
